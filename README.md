@@ -1,6 +1,6 @@
 # 你最像曼联哪位球员？｜26/27 赛季
 
-**[点击进入在线测试](https://red-match-2627.readylyric8192.chatgpt.site)**　·　[下载离线版](./index.html)
+**[点击进入 GitHub Pages 试玩](https://sqguoyuheng-hub.github.io/man-utd-quiz-2627/)**　·　[备用试玩地址](https://red-match-2627.readylyric8192.chatgpt.site)　·　[下载离线版](https://github.com/sqguoyuheng-hub/man-utd-quiz-2627/raw/refs/heads/main/index.html)
 
 最后 5 分钟，比分打平，球到了你脚下。你会自己起脚，还是把队友送上单刀？
 
